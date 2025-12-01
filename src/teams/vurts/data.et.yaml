@@ -33,7 +33,4 @@ members:
     role: "Kehadisain"
     image: "/assets/avatar.webp"
     imageChange: "/assets/avatar.webp"
-  - name: "Mathias Kermes"
-    role: "Turundus ja Sotsiaalmeedia"
-    image: "/assets/avatar.webp"
-    imageChange: "/assets/avatar.webp"
+
