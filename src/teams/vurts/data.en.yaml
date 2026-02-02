@@ -35,7 +35,4 @@ members:
     role: "Bodywork & Design"
     image: "/assets/avatar.webp"
     imageChange: "/assets/avatar.webp"
-  - name: "Mathias Kermes"
-    role: "Marketing & Promotional Content"
-    image: "/assets/avatar.webp"
-    imageChange: "/assets/avatar.webp"
+
